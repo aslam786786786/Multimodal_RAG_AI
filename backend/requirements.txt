@@ -1,0 +1,40 @@
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+sse-starlette==2.2.1
+
+# Azure OpenAI
+openai==1.59.5
+
+# Pinecone
+pinecone-client==5.0.1
+
+# Document Processing
+PyMuPDF==1.25.1
+python-docx==1.1.2
+python-pptx==1.0.2
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Image Processing & OCR
+Pillow==11.1.0
+pytesseract==0.3.13
+
+# Audio Processing
+pydub==0.25.1
+
+# NLP & Chunking
+nltk==3.9.1
+numpy==2.2.1
+
+# Configuration
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# Utilities
+aiofiles==24.1.0
+uuid6==2024.7.10
+
+# Web Search
+duckduckgo-search>=7.0.0
